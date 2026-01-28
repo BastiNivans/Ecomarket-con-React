@@ -1,24 +1,16 @@
-import react from 'react';
+import React from 'react';
+import { Link } from 'react-router-dom';
 
 function Bienvenida() {
-
-    const nombreAlumno = 'Andres Lopez';
-    const edad = 12;
-
     return (
-        <div className='row mt-3'>
-            <div className='col-xl-6'>
-                <h2>Titulo principal</h2>
-                <h4>{nombreAlumno}</h4>
-                <p>La edad del alumno es: {edad}</p>
+        <section className="bg-success text-white py-5 text-center">
+            <div className="container py-5">
+                <h1 className="display-3 fw-bold mb-3">Bienvenido a EcoMarket</h1>
+                <p className="lead mb-4">Productos 100% naturales y sustentables para tu hogar y cuidado personal.</p>
+                <Link to="/productos" className="btn btn-dark btn-lg">Ver Catálogo</Link>
             </div>
-
-            <div className='col-xl-6'>
-                <p>ldu sisaoisapiosaiodsaoiasioaspiodusaodiusapdiuas doisuadopuidouia</p>
-            </div>
-        </div>
+        </section>
     );
-
 }
 
 export default Bienvenida;
